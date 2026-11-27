@@ -22,12 +22,10 @@
                 </div>
                 <div class="fadeaway">
                     <div class="linkrow">
-                        <a id="sprint1">SPRINT #1</a>
-                        <a id="sprint2">SPRINT #2</a>
-                        <a id="sprint3">SPRINT #3</a>
-                        <a id="sprint4">SPRINT #4</a>
-                        <a id="sprint5">SPRINT #5</a>
-                        <a id="sprint6">SPRINT #6</a>
+                        <a href="#title1" id="sprint1">SPRINT #1</a>
+                        <a href="#title2" id="sprint2">SPRINT #2</a>
+                        <a href="#title3" id="sprint5">SPRINT #3</a>
+                        <a id="sprint6">SPRINT #4</a>
                     </div>
                 </div>
             </div>
@@ -42,7 +40,7 @@
             </div>
 
             <div class="textblock">
-                <h1>SPRINT #1</h1>
+                <h1 id="title1">SPRINT #1</h1>
                 <hr>
                 <div class="devider">
                     <p>21\09\2026 - 09\10\2026</p>
@@ -148,7 +146,7 @@
             </div>
 
             <div class="textblock">
-                <h1>SPRINT #2</h1>
+                <h1 id="title2">SPRINT #2</h1>
                 <hr>
                 <div class="devider">
                 <p>19\10\2026 - 06\11\2026</p>
@@ -235,7 +233,124 @@
                 <p>
                     Volgende sprint ga ik weer vragen om de rol van scrummaster over te nemen, zodat ik er persoonlijk voor kan zorgen dat het grote aantal werk dat wij als team klaar moeten hebben goed verdeeld zal zijn, en dat ik er niet weer veel te veel aan mijzelf geef.
                 </p>
+            </div>
 
+            <div class="textblock">
+                <h1 id="title3">SPRINT #3</h1>
+                <hr>
+                <div class="devider">
+                <p>09/11/2026 - 27/11/2026</p>
+                    <div class="starryRow">
+                        <img src="starry.PNG" alt="starry">
+                        <img src="starry.PNG" alt="starry">
+                        <img src="starry.PNG" alt="starry">
+                        <img src="starry.PNG" alt="starry">
+                        <img src="starry.PNG" alt="starry">
+                    </div>
+                </div>
+
+                <p>
+                    Deze sprint verliep goed, maar minder goed dan ik oorspronkelijk had gehoopt. Omdat mijn groepje bij de vorige sprint revieuw als feedback kregen had dat wij ons meer moesten richten op de digitale helft van de ervaaring heb ik ervoor gezorgd dat iedereen in het groepje verandwoordelijk was voor een onderdeel van de digitale ervaring met als idee dat wij die volledig af zouden krijgen voor het einde van deze sprint, en hopenlijk nog wat tijd over zouden hebben om het uiterlijk van de spiegel nog wat te verbeteen. 
+                </p>
+
+                <p>
+                    Maar het bleek uiteindelijk dat mijn plannen een beetje optimistiesch waren.
+                </p>
+
+                <p>
+                    Ik was alweer verandwoordelijk voor het maken en animeren van de UI voor de laadste vier schermen van de ervaring, het homescherm, scan scherm, scan resultaat scherm en het overvieuw / eindscherm. 
+                </p>
+
+                <p>
+                    Natuurlijk ben ik begonnen met het homescherm omdat die het aller makkelijkst zou zijn om snel te realiseren. Alles wat die nodig had was een hardgecodeerde homescherm met en een enkele popup.
+                </p>
+
+                <div class="textrightImageleft">
+                    <video width="250" controls>
+                        <source src="homeScreenVideo.mp4" type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
+
+                    <div class="texterfielderer2">
+                        <div class="textfielder">
+                            <h2>Home scherm animatie</h2>
+                            <p>
+                                Het homescherm is bedoeld om voor 4 seconden zichtbaar te zijn voordat er een popup verscheint die de gebruiker naar de rest van de ervaaring stuurt. In deze video bestond het schan scherm en resultaaten scherm nog niet waardoor ik de gebruiker na de popup nog direct naar het eerste winkelscherm hestuurd word. 
+                            </p>
+
+                            <p>
+                                Het ontwerp voor dit scherm heb ik bijna volledig overgenomen van mijn ontwerp uit sprint 1, behalve dat grote bel icoon boven de popup die ik gestolen heb van het internet om iets meer visuele interesse toe te voegen.
+                            </p>
+                        </div>
+                        <p class="marginBot">13 NOVEMBER 2026</p>
+                    </div>
+                </div>
+
+                <p>
+                    Deze zelfde week is het mij gelukt om het scan-scherm te maken en animeren. Ik vermoedde dat dit lastiger zou zijn vergeleken met het homescreen, maar dit bleek niet waar te zijn, omdat ik binnen een korte tijd al een SVG-animatie online heb gevonden van een knipperend oog die eigenlijk al helemaal perfect was.
+                </p>
+
+                <p>
+                    In de tweede week van deze derde sprint heb ik de laatste twee schermen afgerond (scanresultaat-scherm en overzicht-scherm). Mijn teamlid had al het uiterlijk van deze twee schermen gemaakt in CSS, en het was de bedoeling dat ik die zal laten bewegen.
+                </p>
+
+                <p>
+                    Het scorescherm heb ik helemaal gelaten zoals ik het ontving, maar om mijn ontwerp van sprint een er alsnog in te kunnen verwerken, heb ik het zodanig geanimeerd dat eerst de smiley zou verschijnen met het resultaat daaronder, groot in het midden van het scherm voor een aantal seconden, voordat ik die uitzoom naar hun originele posities en de rest van het scherm liet verschijnen.
+                </p>
+
+                <p>
+                    Maar het tweede scherm dat hij gemaakt had, had ik bijna volledig opnieuw ontworpen voordat ik er verder mee ging werken (met zijn permissie natuurlijk) om de gebruiker minder te verwarren en alle elementen wat duidelijker aan te tonen door de spiegel heen.
+                </p>
+
+                <div class="textleftImageRight">
+                    <div class="texterfielderer2">
+                        <div class="textfielder">
+                            <h2>Resterende animaties</h2>
+                            <p id="scribDoon1">
+                                (Alle zichtbare data is in deze video nog hard gecodeerd.)
+                            </p>
+
+                            <p id="scribDoon1">
+                                Om dit allemaal in elkaar te zetten, heb ik voornamelijk gebruikt wat ik in de vorige sprint heb geleerd over CSS en Vue-animaties, behalve binnen het scorescherm. Zoals je binnen deze video kan zien, telt de score eerst snel, dan langzamer op naarmate hij dichter bij de uiteindelijke score komt. Voor zover ik kon vinden, bestond er geen manier om dit met alleen CSS of Vue te animeren, waardoor ik het met TypeScript heb moeten doen.
+                            </p>
+
+                            <p id="scribDoon1">
+                                Om dit te bereiken heb ik een recursive function aangemaakt binnen een andere functie die continu nagaat hoeveel milliseconden zijn verstreken sinds de overkoepelende animatiefunctie geactiveerd was. Dan vergelijkt die de verstreken tijd met de totale duur van de animatie om te weten hoeveel procent van de animatie verstreken is en naar hoeveel procent van de totale waarde het weergegeven percentage moet veranderen.
+                            </p>
+                        </div>
+                        <p class="marginBot">26 NOVEMBER 2026</p>
+                    </div>
+                    <video width="250" controls>
+                        <source src="AllAnimationsVideo.mp4" type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
+                </div>
+
+                <div class="explenation">
+                    <p>
+                        Verdere uitleg:
+                    </p>
+
+                    <p>
+                        Ook heb ik ervoor gezorgd dat de optlling snel begind en steeds langzaamer word naarmaatie die dichter bij het uiteindelijke perentage naderd. In de formule die berekent welk percentage getoond moet worden iedere milliseconde, gebaseerd op hoeveel procent van de animatieduur voorbij is, worden nummers tussen 0 en 1 gebruikt om te bepalen welk getal het percentage moet zijn iedere frame. Dus op 50% van de animatie zal het 0.5 zijn, maar als ik deze lineaire nummers direct gebruik om de percentage aan te passen dan is de snelheid van de animatie ook lineair. Om het eerst sneller en dan slomer te animeren heb ik deze simpele formule online gevonden die lineaire percentages ‘bevelt’:
+                    </p>
+
+                    <p>
+                        "bevelledProgress = (1 - progress)^4"
+                    </p>
+
+                    <p>
+                        Omdat het getallen van 0 tot 1 bevalt, moet het nummer 1 honderd procent voorstellen. Dus als progress 0.5 is dan word de beveledProgress die ik uiteindelijk gebruik om ook echt de percentage aan te passen 0.9375, wat betekend dat halverwegen de animatie de percentage al op 93% van de gewensde waarde zit.   
+                    </p>
+                </div>
+
+                    <p>
+                        En hoewel het mij gelukt is om mijn werk voor de deadline af te ronden, was het mijn groepje niet gelukt om alles samen te voegen voor de sprint revieuw, waardoor die niet zo goed is verlopen. 
+                    </p>
+
+                    <p>
+                        Er werd van ons verwacht dat wij gebruikerstesten uitvoerden, maar omdat wij nog geen testbare versie hadden is dat niet mogenlijk geweest. Dit is wat ik mee wil nemen naar de volgende sprint, ik wil bewijzen dat de ervaaring die ik ontworpen had zijn doel kan berijken, of erachter komen waarom dit niet het geval is zodat ik het nog kan verbeteren voor de expo. 
+                    </p>
             </div>
 
         </div>
@@ -246,7 +361,9 @@
     </div>
 </body>
 <style>
-
+html {
+  scroll-behavior: smooth;
+}
     .explenation {
         background-color: #393A4F;
         padding: 10px;
@@ -295,6 +412,13 @@
     .textrightImageleft p {
         padding-top: 10px;
     }
+
+    .textrightImageleft video {
+        margin-right: 20px;
+    }
+    .textleftImageRight video {
+        margin-left: 20px;
+    }
     .imagescroller {
         display: flex;
         flex-direction: column;
@@ -319,28 +443,7 @@
     }
     #moodboard {
         width: 100%;
-        /* position: relative;
-        z-index: 2;
-        border-radius: 10px 0 10px 0; */
     }
-    /* .imageBordererMoodboard {
-        position: relative;
-        margin-bottom: 30px;
-    }
-
-    .imageBordererMoodboard div {
-        position: absolute;
-        width: 610px;
-        height: 442px;
-        max-width: 610px;
-        max-height: 442px;
-        top: 0;
-        background-color: #F0DD90;
-        z-index: 1;
-        padding-bottom: 10px;
-        padding-right: 10px;
-        border-radius: 12px 10px 10px 10px;
-    } */
 
     .textBottomImageTop {
          background-color: #3A4F4A;
@@ -383,6 +486,10 @@
     }
 
     img {
+        border: solid #F0DD90 3px;
+        border-radius: 5px;
+    }
+    video {
         border: solid #F0DD90 3px;
         border-radius: 5px;
     }
@@ -483,7 +590,7 @@
         padding: 6px;
         font-size: 15px;
         white-space: nowrap;
-        margin: 2px 3px 2px;
+        margin: 2px 6px 2px;
     }
     .linkrow {
         padding: 10px;
